@@ -1,15 +1,21 @@
 Sector,Company Name,Industry,Symbol,Series,ISIN Code,Status
+nifty100,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
+nifty200,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
+nifty500,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
 nifty500,JSW Dulux Ltd.,Consumer Durables,JSWDULUX,EQ,INE133A01011,MAPPING_NOT_FOUND
 nifty500healthcare,J.B. Chemicals & Pharmaceuticals Ltd.,Healthcare,JBCHEPHARM,EQ,INE572A01036,MAPPING_NOT_FOUND
+niftyauto,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
 niftycapitalgoods,TD Power Systems Ltd.,Capital Goods,TDPOWERSYS,EQ,INE419M01027,MAPPING_NOT_FOUND
 niftyhospitals,Jupiter Life Line Hospitals Ltd.,Healthcare,JLHL,EQ,INE682M01012,MAPPING_NOT_FOUND
 niftyhousing,Housing Development Finance Corporation Ltd.,FINANCIAL SERVICES,HDFC,EQ,INE001A01036,MAPPING_NOT_FOUND
 niftyhousing,Kotak Mahindra Bank Ltd.,FINANCIAL SERVICES,KOTAKBANK,EQ,INE237A01028,MAPPING_NOT_FOUND
 niftyhousing,Tata Steel Ltd.,METALS,TATASTEEL,EQ,INE081A01012,MAPPING_NOT_FOUND
 niftyindiainternetindex,AvenuesAI Ltd.,Financial Services,CCAVENUE,EQ,INE483S01020,MAPPING_NOT_FOUND
+niftyindiamanufacturing,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
 niftymicrocap250,AvenuesAI Ltd.,Financial Services,CCAVENUE,EQ,INE483S01020,MAPPING_NOT_FOUND
 niftymicrocap250,Dummy Inox Green Ltd.,Construction,DUMMYINXGN,EQ,DUM510W01014,MAPPING_NOT_FOUND
 niftymicrocap250,Dummy Triveni Ltd.,Capital Goods,DUMMYTRVN,EQ,DUM256C01024,MAPPING_NOT_FOUND
+niftynext50,Bosch Ltd.,Automobile and Auto Components,BOSCHLTD,EQ,INE323A01026,MAPPING_NOT_FOUND
 niftyreitsandrealty,Brookfield India Real Estate Trust,Realty,BIRET,RR,INE0FDU25010,MAPPING_NOT_FOUND
 niftyreitsandrealty,EMBASSY OFFICE PARKS REIT,Realty,EMBASSY,RR,INE041025011,MAPPING_NOT_FOUND
 niftyreitsandrealty,Knowledge Realty Trust,Realty,KRT,RR,INE1JAR25012,MAPPING_NOT_FOUND
